@@ -1,29 +1,30 @@
 # AI Summarizer
-A simple application with use of AI to generate the summaru of text and pdf files.
 
-## Feature
- - File upload
- - Content review
- - summarize txt and pdf files with gemini
- - Review history of use
+A simple AI-powered application that summarizes text files.
+
+## Features
+
+- Upload `.txt` files
+- Preview file content
+- Summarize text files using Gemini
+- Save and review summary history
 
 ---
 
 ## Tech Stack
 
 - Python
-- pandas
 - SQLite
-- SQLAlchemy
 - Streamlit
-- Googlegerativeai
-- Dotenv
+- Google Generative AI
+- python-dotenv
 
-## Project stucture
+---
+
+## Project Structure
 
 ```text
-SalesDashboard/
-│
+AISummarizerDatabase/
 │
 ├── database/
 │   └── summaries.db
@@ -31,16 +32,14 @@ SalesDashboard/
 ├── src/
 │   ├── app.py
 │   ├── db.py
-│   ├── gemini.py
-│__ .env
+│   └── gemini.py
 │
 ├── requirements.txt
 ├── .gitignore
 └── README.md
 ```
----
+--- 
 
-## Installation
 ## Installation
 
 Clone repository:
@@ -71,4 +70,10 @@ Install dependencies:
 
 ```bash
 pip install -r requirements.txt
+```
+
+Create a `.env` file in the root directory:
+
+```env
+GOOGLE_API_KEY=your_api_key_here
 ```

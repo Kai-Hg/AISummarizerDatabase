@@ -12,7 +12,7 @@ genai.configure(api_key=GOOGLE_API_KEY)
 
 def summarize_text(text):
 
-    prompt = f"""   
+    prompt = f"""
     Summarize this documet:
 
     {text}
