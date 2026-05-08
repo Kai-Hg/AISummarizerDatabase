@@ -52,7 +52,7 @@ git clone https://github.com/Kai-Hg/AISummarizerDatabase
 Move into project folder:
 
 ```bash
-cd salesdashboard
+cd AiDocummentSummarizer
 ```
 
 Create virtual environment:
